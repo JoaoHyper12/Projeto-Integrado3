@@ -8,7 +8,7 @@
 
 [Introduction to UI and UX Design](https://www.codecademy.com/learn/intro-to-ui-ux)
 
-[How to Use Flex in Tailwind CSS and Justify Flex Items](https://www.freecodecamp.org/news/how-to-use-flex-in-tailwind-css-and-justify-flex-items/)
+[Learn HTML](https://www.codecademy.com/enrolled/courses/learn-html)
 
 [How to Create a Landing Page with Bootstrap 5 and Context7 MCP AI](https://www.freecodecamp.org/news/create-a-landing-page-with-bootstrap-5-and-context7-mcp-ai/)
 
