@@ -10,6 +10,6 @@
 
 [Learn HTML](https://www.codecademy.com/enrolled/courses/learn-html)
 
-[Learn CSS: Introduction]([https://www.freecodecamp.org/news/create-a-landing-page-with-bootstrap-5-and-context7-mcp-ai/](https://www.codecademy.com/enrolled/courses/learn-css-introduction))
+[Learn CSS: Introduction]([https://www.freecodecamp.org/news/create-a-landing-page-with-bootstrap-5-and-context7-mcp-ai/](https://www.codecademy.com/enrolled/courses/learn-css-introduction)
 
 
