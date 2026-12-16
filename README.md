@@ -6,6 +6,8 @@
 
 2. Programação Front-End
 
+3. Programação
+
 [Introduction to UI and UX Design](https://www.codecademy.com/learn/intro-to-ui-ux)
 
 [Learn HTML](https://www.codecademy.com/enrolled/courses/learn-html)
